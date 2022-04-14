@@ -60,7 +60,8 @@ POST /:role/:node_id/agreement/:agreement_id/status
    "requested": 100,
    "accepted": 0,
    "confirmed": 0,
-   "ts": "2022-04-14T07:34:56.145Z"
+   "ts": "2022-04-14T07:34:56.145Z",
+   "status": "closed"
 }
 ```
 
