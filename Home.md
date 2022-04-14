@@ -42,7 +42,8 @@ POST /:role/:node_id/agreement/:agreement_id
 struct Agreement {
    peer_id: String,
    created_ts : DateTime<Utc>,
-   valid_to : Optional<Utc>,
+   valid_to : Optional<DateTime<Utc>>,
+   runtime : Optional<String>,
    payment_platform: String,
    subnet: Optional<String>
    image_url : Optional<String>
